@@ -4,9 +4,9 @@ Welcome to **CI_Auth**, is a version of CodeIgniter 2.1.3 that contains librarie
 
 ## Auth library
 This library contains three methods, these methods are authentication, login and logout.
-The "authentication" method authenticates the user and returns an array of user data to be used in the session.
-The "login" method creates a session with the data returned by the "authentication" method. Default redirects to "main", but can configure.
-The "logout" method destroy session created by the "login" method. Default redirects to "auth_users/login" , but can configure.
+* The "authentication" method authenticates the user and returns an array of user data to be used in the session.
+* The "login" method creates a session with the data returned by the "authentication" method. Default redirects to "main", but can configure.
+* The "logout" method destroy session created by the "login" method. Default redirects to "auth_users/login" , but can configure.
 
 ## Login_required library
 This library is used to restrict access to unauthenticated users, and the redirects to "main". But, can configure. If used to restrict views, in where need authentication.
