@@ -61,7 +61,6 @@ Using "Auth" Library
 
 
 ```
-#!php
 <?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class Auth_users extends CI_Controller {
@@ -100,7 +99,6 @@ use advanced
 
 
 ```
-#!php
 <?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class Auth_users extends CI_Controller {
