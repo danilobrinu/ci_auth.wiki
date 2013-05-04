@@ -28,7 +28,7 @@ logout(redirect_to(**string**)), can configure redirect to if you pass one param
 
 ---
 
-##### How to use #####
+###### HOW TO USE ######
 
 Load the "Auth" library in your controller or /application/config/autoload.php. I recommended load library in /appplication/config/autoload.php to use all time.
 
