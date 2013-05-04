@@ -3,7 +3,7 @@
 This library is used to restrict access to unauthenticated users, and the redirects to "main". But, can configure.
 If used to restrict views, in where need authentication. 
 
-##### HOW TO USE #####
+###### HOW TO USE ######
 
 Load library in your controller, not load library in /application/config/autoload.php. Load library in the controllers needing.
 
