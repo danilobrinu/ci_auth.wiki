@@ -14,7 +14,8 @@ This library is used to restrict access to unauthenticated users, and the redire
 ## Permission_required library
 This library is used to restrict access to unauthorized users if have not permission or permissions. Contain two methods "has_permission" and "has_permissions"; 
 * The "has_permission", restricts access if you have not permission; 
-* The "has_permissions", restricts access if you have not permissions, one and more permissions. The two methods redirects to "main" if restriction is false, but can configure.
+* The "has_permissions", restricts access if you have not permissions, one and more permissions. 
+The two methods redirects to "main" if restriction is false, but can configure.
 
 ## Group_required library
 This library is used to restrict access to authorized users if have not group or groups. Contain two methods "has_group" and "has_groups"; the first, restricts access if you have not group; the last, restricts access if you have not groups, one and more groups. The two methods redirects to "main" if restriction is false, but can configure.
