@@ -50,7 +50,6 @@ in /application/config/autoload.php
 
 
 ```
-#!php
 <?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 .....
 $autoload["libraries"] = array("auth"); // line 55
