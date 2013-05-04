@@ -35,7 +35,6 @@ Load the "Auth" library in your controller or /application/config/autoload.php. 
 In your controller
 
 ```
-#!php
 <?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class My_controller extends CI_Controller {
