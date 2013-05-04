@@ -4,7 +4,7 @@ Welcome to CI_Auth, is a version of CodeIgniter 2.1.3 that contains libraries fo
 
 ## The Auth library
 contain three methods (_authentication, login and logout_). 
-The Auth library enable authentication (authentication) and use the authenticated user's information, also allows you to start () and logout () 
+The Auth library enable authentication (authentication) and use the authenticated user's information, also allows you to start (login) and logout (logout) 
 ## The Login_required library
 ## The Permission_required library
 ## The Group_required library
