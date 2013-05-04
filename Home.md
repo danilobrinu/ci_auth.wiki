@@ -1,6 +1,6 @@
 # CI_Auth
 
-Welcome to **CI_Auth**, is a version of CodeIgniter 2.1.3 that contains libraries for **handling authentication**, _inspired by Django authentication._ These libraries are [Auth](), [Login_required](), [Permission_required](), [Group_required](), [Pass_test_required]() and [Syncdb]().
+Welcome to **CI_Auth**, is a version of CodeIgniter 2.1.3 that contains libraries for **handling authentication**, _inspired by Django authentication._ These libraries are [Auth](https://github.com/danilobrinu/ci_auth/wiki/Auth-Library), [Login_required](https://github.com/danilobrinu/ci_auth/wiki/Login_required-Library), [Permission_required](https://github.com/danilobrinu/ci_auth/wiki/Permission_required-Library), [Group_required](https://github.com/danilobrinu/ci_auth/wiki/Group_required-Library), [Pass_test_required](https://github.com/danilobrinu/ci_auth/wiki/Pass_test_required-Library) and [Syncdb](https://github.com/danilobrinu/ci_auth/wiki/Syncdb-Library).
 
 ## Auth library
 contain three methods (_authentication, login and logout_). 
