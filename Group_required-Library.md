@@ -2,7 +2,7 @@
 
 This library is used to restrict access to authorized users if have not group or groups. Contain two methods "has_group" and "has_groups"; the first, restricts access if you have not group; the last, restricts access if you have not groups, one and more groups. The two methods redirects to "main" if restriction is false, but can configure. 
 
-##### How to use #####
+###### HOW TO USE ######
 
 Load library in your controller, not load library in /application/config/autoload.php. Load library in the controllers needing.
 
