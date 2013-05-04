@@ -1,0 +1,1 @@
+This library contains three methods, these methods are ***authentication, login and logout***.
