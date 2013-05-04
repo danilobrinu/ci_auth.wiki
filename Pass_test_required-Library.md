@@ -2,7 +2,7 @@
 
 This library is used to restrict access to authorized users if not pass test with method "test", redirects to "main" if restriction is false, but can configure. 
 
-##### How to use #####
+###### HOW TO USE ######
 
 Load library in your controller, not load library in /application/config/autoload.php. Load library in the controllers needing.
 
