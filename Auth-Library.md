@@ -6,27 +6,15 @@ This library contains three methods, these methods are ***authentication, login 
 
 The "*authentication*" method authenticates the user and returns an array of user data to be used in the session. 
 
-*Parameters*
-
-authentication(username(**string**), password(**string**), another_data(**array**)), the third parameter is used to send data to the other session by an array.
-
 > Note: **password is encrypt (sha1) and compare with password field of auth_user table, create user with password encrypt sha1**
 
 ---
 
 The "*login*" method creates a session with the data returned by the "*authentication*" method. Default redirects to "main", but can configure.
 
-*Parameters*
-
-login(session_data(**array**), redirect_to(**string**)),  the third parameter is used configure to redirect to.
-
 ---
 
 The "*logout*" method destroy session created by the "login" method. Default redirects to "auth_users/login" , but can configure.
-
-*parameters*
-
-logout(redirect_to(**string**)), can configure redirect to if you pass one parameter to "redirect_to".
 
 ---
 
