@@ -10,6 +10,8 @@ The "*authentication*" method authenticates the user and returns an array of use
 
 authentication(username(**string**), password(**string**), another_data(**array**)), the third parameter is used to send data to the other session by an array.
 
+Note: **password is encrypt (sha1) and compare with password field of auth_user table, create user with password encrypt sha1**
+
 ---
 
 The "*login*" method creates a session with the data returned by the "*authentication*" method. Default redirects to "main", but can configure.
