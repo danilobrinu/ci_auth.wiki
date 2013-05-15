@@ -6,7 +6,7 @@
 This library contains three methods, these methods are **authentication**, **login** and **logout**.
 
 * The "authentication" method authenticates the user and returns an array of user data to be used in the session.
-* The "login" method creates a session with the data returned by the **authentication method**. Default redirects **to main**, but can configure.
+* The "login" method creates a session with the data returned by the **authentication method**. Default redirects **admin_site**, but can configure.
 * The "logout" method destroy session created by the **login method**. Default redirects to **admin_site/login **, but can configure.
 
 ## Login_required Library
