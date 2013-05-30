@@ -2,15 +2,15 @@
 
 This library contains three methods, these methods are ***authentication, login and logout***.
 
-* The *authentication* method authenticates the user and returns an array of user data to be used in the session. 
+* The **authentication** method authenticates the user and returns an array of user data to be used in the session. 
 
 > Note: **password is encrypt (sha1) and compare with password field of auth_user table, create user with password encrypt sha1**
 
 
-* The *login* method creates a session with the data returned by the "*authentication*" method. Default redirects to "admin_site", but can configure.
+* The **login** method creates a session with the data returned by the "*authentication*" method. Default redirects to "admin_site", but can configure.
 
 
-* The *logout* method destroy session created by the "login" method. Default redirects to "admin_site/login" , but can configure.
+* The **logout** method destroy session created by the "login" method. Default redirects to "admin_site/login" , but can configure.
 
 
 ###### HOW TO USE ######
