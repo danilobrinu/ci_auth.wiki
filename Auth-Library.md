@@ -10,7 +10,7 @@ This library contains three methods, these methods are ***authentication, login 
 * The **login** method creates a session with the data returned by the **authentication** method. Default redirects to "admin_site", but can configure.
 
 
-* The **logout** method destroy session created by the "login" method. Default redirects to "admin_site/login" , but can configure.
+* The **logout** method destroy session created by the **login** method. Default redirects to "admin_site/login" , but can configure.
 
 
 ###### HOW TO USE ######
