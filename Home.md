@@ -5,9 +5,9 @@
 ## Auth Library
 This library contains three methods, these methods are **authentication**, **login** and **logout**.
 
-* The "authentication" method authenticates the user and returns an array of user data to be used in the session.
-* The "login" method creates a session with the data returned by the **authentication method**. Default redirects **admin_site**, but can configure.
-* The "logout" method destroy session created by the **login method**. Default redirects to **admin_site/login**, but can configure.
+* The **authentication** method authenticates the user and returns an array of user data to be used in the session.
+* The **login** method creates a session with the data returned by the **authentication method**. Default redirects **admin_site**, but can configure.
+* The **logout** method destroy session created by the **login method**. Default redirects to **admin_site/login**, but can configure.
 
 ## Login_required Library
 This library is used to restrict access to unauthenticated users, and the redirects **to main**. But, can configure. If used to restrict views, in where need authentication.
@@ -22,8 +22,8 @@ The two methods redirects to "main" if restriction is false, but can configure.
 
 ## Group_required Library
 This library is used to restrict access to authorized users if have not group or groups. Contain two methods **has_group** and **has_groups**.
-* The "has_group", restricts access if you have not group. 
-* The "has_groups", restricts access if you have not groups, one and more groups. 
+* The **has_group**, restricts access if you have not group. 
+* The **has_groups**, restricts access if you have not groups, one and more groups. 
 
 The two methods redirects **to main** if restriction is false, but can configure.
 
