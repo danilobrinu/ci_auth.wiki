@@ -15,7 +15,7 @@ This library contains three methods, these methods are ***authentication, login 
 
 ###### HOW TO USE ######
 
-Load the "Auth" library in your controller or /application/config/autoload.php. I recommended load library in /appplication/config/autoload.php to use all time.
+Load the **Auth** library in your controller or **/application/config/autoload.php**. I recommended load library in **/appplication/config/autoload.php** to use all time.
 
 In your controller
 
