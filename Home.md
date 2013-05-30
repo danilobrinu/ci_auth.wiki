@@ -15,8 +15,8 @@ This library is used to restrict access to unauthenticated users, and the redire
 ## Permission_required Library
 This library is used to restrict access to unauthorized users if have not permission or permissions. Contain two methods **has_permission** and **has_permissions**. 
 
-* The "has_permission", restricts access if you have not permission. 
-* The "has_permissions", restricts access if you have not permissions, one and more permissions. 
+* The **has_permission**, restricts access if you have not permission. 
+* The **has_permissions**, restricts access if you have not permissions, one and more permissions. 
 
 The two methods redirects to "main" if restriction is false, but can configure.
 
