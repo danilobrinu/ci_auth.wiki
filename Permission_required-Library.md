@@ -1,10 +1,10 @@
 #### **Permission_required Library** ####
 
-This library is used to restrict access to unauthorized users if have not permission or permissions. Contain two methods "has_permission" and "has_permissions"; the first, restricts access if you have not permission; the last, restricts access if you have not permissions, one and more permissions. The two methods redirects to "main" if restriction is false, but can configure. 
+This library is used to restrict access to unauthorized users if have not permission or permissions. Contain two methods **has_permission** and **has_permissions**; the first, restricts access if you have not permission; the last, restricts access if you have not permissions, one and more permissions. The two methods redirects to **main** if restriction is false, but can configure. 
 
 ###### HOW TO USE ######
 
-Load library in your controller, not load library in /application/config/autoload.php. Load library in the controllers needing.
+Load library in your controller, **not load library in /application/config/autoload.php**. Load library in the controllers needing.
 
 in your controller
 
