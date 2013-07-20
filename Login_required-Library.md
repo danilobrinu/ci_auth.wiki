@@ -39,13 +39,15 @@ class My_controller extends CI_Controller {
     function __construct() {
         parent::__construct();
         // Load libray in "construct" function, if your need restrict all views
-        // $this->load->library("login_required", $redirect_to = "login_page");
+        // $config = array("redirect_to" => "login_page");
+        // $this->load->library("login_required", $config);
     }
 
     function hello()
     {
         // if only need restrict view, load library in your view
-        $this->load->library("login_required", $redirect_to = "login_page");
+        $config = array("redirect_to" => "login_page");
+        $this->load->library("login_required", $config);
         // put your code to view after this line
     }
 }
