@@ -19,7 +19,7 @@ Load the **Auth** library in your controller or **/application/config/autoload.p
 
 In your controller
 
-```
+```php
 <?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class My_controller extends CI_Controller {
@@ -34,7 +34,7 @@ class My_controller extends CI_Controller {
 in /application/config/autoload.php
 
 
-```
+```php
 <?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 .....
 $autoload["libraries"] = array("auth"); // line 55
@@ -44,7 +44,7 @@ $autoload["libraries"] = array("auth"); // line 55
 Using "Auth" Library 
 
 
-```
+```php
 <?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class Auth_users extends CI_Controller {
@@ -82,7 +82,7 @@ class Auth_users extends CI_Controller {
 use advanced
 
 
-```
+```php
 <?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class Auth_users extends CI_Controller {
