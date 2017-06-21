@@ -31,7 +31,7 @@ class My_controller extends CI_Controller {
 }
 ```
 
-user advanced
+use advanced
 
 ```php
 <?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
