@@ -8,7 +8,7 @@ Load library in your controller, not load library in /application/config/autoloa
 
 in your controller
 
-```
+```php
 <?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class My_controller extends CI_Controller {
@@ -33,9 +33,9 @@ class My_controller extends CI_Controller {
 }
 ```
 
-user advanced
+use advanced
 
-```
+```php
 <?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class My_controller extends CI_Controller {
