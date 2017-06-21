@@ -1,6 +1,6 @@
 #### **Syncdb Library** ####
 
-This library contains methods to create the tables of authentication, used by the librerias of CodeIgniter_Auth.
+This library contains methods to create the tables of authentication, used by the libraries of CodeIgniter_Auth.
 
 ###### HOW TO USE ######
 
