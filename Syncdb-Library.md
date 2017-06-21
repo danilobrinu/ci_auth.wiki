@@ -6,7 +6,7 @@ This library contains methods to create the tables of authentication, used by th
 
 Load **Syncdb** library in your **/application/config/autoload.php**.
 
-```
+```php
 <?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 .....
 $autoload["libraries"] = array("syncdb"); // line 55
